@@ -1,38 +1,8 @@
-== Mittwoch, 2. Dezember 2026  special=None
+== Freitag, 4. Dezember 2026  special=None
 Gemini models: antigravity-preview-05-2026, antigravity-preview-09-2026, antigravity-preview-latest, deep-research-max-preview-04-2026, deep-research-preview-04-2026, gemini-2.5-computer-use-preview-10-2025, gemini-2.5-flash, gemini-2.5-flash-image, gemini-2.5-flash-lite, gemini-2.5-flash-preview-tts, gemini-2.5-pro, gemini-2.5-pro-preview-tts, gemini-3-flash-preview, gemini-3-pro-image, gemini-3-pro-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-image-preview, gemini-3.1-flash-lite, gemini-3.1-flash-lite-image, gemini-3.1-flash-lite-preview, gemini-3.1-flash-tts-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-3.8-flash-lite-tts, gemini-3.8-flash-tts, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, gemini-flash-latest, gemini-flash-lite-latest, gemini-nano-banana-2.1, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-pro-latest, gemini-robotics-er-2-preview, gemma-4-26b-a4b-it, gemma-4-31b-it, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5, nano-banana-pro-preview
 Using Gemini model: gemini-3.8-flash
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[gemini gemini-3.8-flash] in=4431 out=2748
-  drop weather: wind Der Wind fegt ordentlich durch die Straßen und wirbelt alles
-[gemini gemini-3.8-flash] in=1449 out=441
-  fix 7: Lass die Last des Tages vor der Zimmertür stehen. Jetzt zählt nur noch das weiche Kissen und deine wohlverdiente Pause. 🌙  ->  Lass die Last des Tages vor der Zimmertür stehen. Jetzt zählen nur noch das weiche Kissen und deine wohlverdiente Pause. 🌙
-  fix 13: Sei geduldig mit dir selbst. Auch die stärksten Wurzeln wachsen im Verborgenen, ehe sie feste Triebe tragen. 🌿  ->  Sei geduldig mit dir selbst. Auch die stärksten Wurzeln wachsen im Verborgenen, ehe neue Triebe sprießen. 🌿
-  fix 20: Menschen wie du machen das Leben reicher, einfach weil es dich gibt. Danke für jedes Gespräch und deine Treue über all die Zeit.  ->  Ein Mensch wie du macht das Leben reicher, einfach weil es dich gibt. Danke für jedes Gespräch und deine Treue über all die Zeit.
-  fix 22: Goldenes Licht flutet die Straßen! Schnapp dir die Sonnenbrille, geh raus und tanke diese herrliche Helligkeit voll auf.  ->  Goldenes Licht flutet die Straßen! Schnapp dir die Sonnenbrille, geh raus und tanke diese herrliche Sonne auf.
-  fix 25: Ein dichter Wolkenteppich lädt dazu ein, einen Gang herunterzuschalten. Gönn dir heute ganz entspannt ruhige Wohlfühlzeit.  ->  Ein dichter Wolkenteppich lädt dazu ein, einen Gang herunterzuschalten. Gönn dir heute ganz entspannt eine ruhige Wohlfühlzeit.
-  fix 26: Das gleichmäßige Klopfen der Tropfen ans Fenster hat etwas Beruhigendes. Mach die Heizung an und mach es dir behaglich. 🌧️  ->  Das gleichmäßige Klopfen der Tropfen ans Fenster hat etwas Beruhigendes. Dreh die Heizung auf und mach es dir behaglich. 🌧️
-  fix 35: Väterchen Frost hat die Scheiben mit Eisblumen verziert. Mütze auf, Schal umwickeln und tapfer der Kälte trotzen!  ->  Väterchen Frost hat die Scheiben mit Eisblumen verziert. Mütze auf, Schal um und tapfer der Kälte trotzen!
-  fix 36: Die Luft brennt herrlich frisch in den Lungen. Umso schöner ist es, sich danach an einer heißen Tasse aufzuwärmen.  ->  Die Luft prickelt herrlich frisch in den Lungen. Umso schöner ist es, sich danach an einer heißen Tasse aufzuwärmen.
-   saved 22 quotes, 15 weather
-== Donnerstag, 3. Dezember 2026  special=None
-!! generation failed for 2026-12-03: The read operation timed out
-photos: autumn leaves
-photos: candles cozy
+!! generation failed for 2026-12-04: The read operation timed out
+== Samstag, 5. Dezember 2026  special=None
 HTTP 503: {
   "error": {
     "code": 503,
@@ -57,7 +27,11 @@ HTTP 503: {
   }
 }
 
-!! photos failed: HTTP Error 503: Service Unavailable
+!! generation failed for 2026-12-05: HTTP Error 503: Service Unavailable
+photos: red roses
+   skip download: HTTP Error 403: Forbidden
+photos: wildflowers meadow
+!! photos failed: The read operation timed out
 landing: index.html
 legal: datenschutz.html + impressum.html
-feed: 11 days, 247 quotes, 240 weather, 31 photos
+feed: 10 days, 225 quotes, 240 weather, 31 photos
