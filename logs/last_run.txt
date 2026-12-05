@@ -1,37 +1,29 @@
-== Freitag, 4. Dezember 2026  special=None
+== Samstag, 5. Dezember 2026  special=None
 Gemini models: antigravity-preview-05-2026, antigravity-preview-09-2026, antigravity-preview-latest, deep-research-max-preview-04-2026, deep-research-preview-04-2026, gemini-2.5-computer-use-preview-10-2025, gemini-2.5-flash, gemini-2.5-flash-image, gemini-2.5-flash-lite, gemini-2.5-flash-preview-tts, gemini-2.5-pro, gemini-2.5-pro-preview-tts, gemini-3-flash-preview, gemini-3-pro-image, gemini-3-pro-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-image-preview, gemini-3.1-flash-lite, gemini-3.1-flash-lite-image, gemini-3.1-flash-lite-preview, gemini-3.1-flash-tts-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-3.8-flash-lite-tts, gemini-3.8-flash-tts, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, gemini-flash-latest, gemini-flash-lite-latest, gemini-nano-banana-2.1, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-pro-latest, gemini-robotics-er-2-preview, gemma-4-26b-a4b-it, gemma-4-31b-it, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5, nano-banana-pro-preview
 Using Gemini model: gemini-3.8-flash
-!! generation failed for 2026-12-04: The read operation timed out
-== Samstag, 5. Dezember 2026  special=None
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-!! generation failed for 2026-12-05: HTTP Error 503: Service Unavailable
-photos: red roses
+[gemini gemini-3.8-flash] in=4437 out=2774
+[gemini gemini-3.8-flash] in=1499 out=440
+  fix 10: Kerzenschein verblasst, die Nacht übernimmt das Zepter. Schlafe fest, erhole dich von Herzen und wache morgen erfrischt auf.  ->  Kerzenschein verblasst, die Nacht übernimmt das Zepter. Schlafe fest, erhole dich gut und wache morgen erfrischt auf.
+  fix 16: In der Ruhe liegt oft die wahrhaftige Kraft. Schaffe dir Freiräume und lass deine Zuversicht Schritt für Schritt wachsen.  ->  In der Ruhe liegt oft die wahre Kraft. Schaffe dir Freiräume und lass deine Zuversicht Schritt für Schritt wachsen.
+  fix 23: Goldene Sonnenstrahlen wärmen die Wangen und erhellen das Gemüt. Lass dir diesen sonnigen Tag so richtig gut schmecken!  ->  Goldene Sonnenstrahlen wärmen die Wangen und erhellen das Gemüt. Lass es dir an diesem sonnigen Tag so richtig gutgehen!
+  fix 26: Tropfen prasseln leise an die Scheiben – die beste Musik für einen warmen Tee und eine kuschelige Auszeit zuhause.  ->  Tropfen klopfen leise an die Scheiben – die beste Musik für einen warmen Tee und eine kuschelige Auszeit zuhause.
+  fix 28: Leise rieseln weiße Flocken herab und verzaubern die Welt in ein Wintermärchen. Genieß den zauberhaften Winterspaziergang!  ->  Leise rieseln weiße Flocken herab und verwandeln die Welt in ein Wintermärchen. Genieß einen herrlichen Winterspaziergang!
+  fix 31: Wenn der Nebel die Welt sanft einhüllt, wird alles angenehm leise. Mach es dir warm und genieß diesen verträumten Tag.  ->  Wenn der Nebel die Welt sanft einhüllt, wird alles angenehm leise. Mach es dir gemütlich und genieß diesen verträumten Tag.
+  fix 32: Der Wind pustet den Kopf herrlich frei! Gut eingepackt tut ein Schritt an die frische Luft jetzt richtig gut.  ->  Der Wind pustet den Kopf herrlich frei! Warm eingepackt tut ein Schritt an die frische Luft jetzt richtig gut.
+  fix 36: Klirrender Frost lässt die Gräser glitzern. Zieh Mütze und Schal über und freu dich danach auf ein herrlich warmes Zimmer.  ->  Klirrender Frost lässt die Gräser glitzern. Zieh Mütze und Schal an und freu dich danach auf ein herrlich warmes Zimmer.
+   saved 22 quotes, 16 weather
+== Sonntag, 6. Dezember 2026  special={'name': '2. Advent & Nikolaustag', 'heading': 'Schönen 2. Advent', 'mood': 'kerzen', 'tone': 'besinnlich, gemütlich'}
+[gemini gemini-3.8-flash] in=4469 out=3077
+[gemini gemini-3.8-flash] in=1660 out=228
+  fix 0: Ein Hauch von Zimt und frischem Gebäck liegt in der Luft. Schwing dich behutsam aus den Federn und hab einen wunderbaren Start in den Tag!  ->  Ein Hauch von Zimt und frischem Gebäck liegt in der Luft. Komm ganz behutsam aus den Federn und hab einen wunderbaren Start in den Tag!
+  fix 16: Jeder Schritt vorwärts zählt, ganz gleich wie klein er scheinen mag. Sei stolz auf alles, was du bisher gemeistert hast.  ->  Jeder Schritt vorwärts zählt, ganz gleich, wie klein er scheinen mag. Sei stolz auf alles, was du bisher gemeistert hast.
+  fix 28: Auch hinter einer dichten Wolkendecke wartet das Licht. Mach es dir drinnen behaglich und mach dir deinen eigenen Sonnenschein.  ->  Auch hinter einer dichten Wolkendecke wartet das Licht. Mach es dir drinnen behaglich und sorge für deinen eigenen Sonnenschein.
+  fix 40: Väterchen Frost hat die Welt fest im Griff. Mütze auf, Schal umgebunden und die herrlich frische Winterkälte genießen!  ->  Väterchen Frost hat die Welt fest im Griff. Mütze auf, Schal um und die herrlich frische Winterkälte genießen!
+   saved 26 quotes, 16 weather
+photos: full moon
    skip download: HTTP Error 403: Forbidden
-photos: wildflowers meadow
-!! photos failed: The read operation timed out
+photos: starry night sky
+[gemini gemini-3.8-flash] in=4721 out=216
 landing: index.html
 legal: datenschutz.html + impressum.html
-feed: 10 days, 225 quotes, 240 weather, 31 photos
+feed: 12 days, 273 quotes, 240 weather, 31 photos
