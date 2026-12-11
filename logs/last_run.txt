@@ -1,32 +1,15 @@
-== Donnerstag, 10. Dezember 2026  special=None
-Gemini models: antigravity-preview-05-2026, antigravity-preview-09-2026, antigravity-preview-latest, deep-research-max-preview-04-2026, deep-research-preview-04-2026, gemini-2.5-computer-use-preview-10-2025, gemini-2.5-flash, gemini-2.5-flash-image, gemini-2.5-flash-lite, gemini-2.5-flash-preview-tts, gemini-2.5-pro, gemini-2.5-pro-preview-tts, gemini-3-flash-preview, gemini-3-pro-image, gemini-3-pro-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-image-preview, gemini-3.1-flash-lite, gemini-3.1-flash-lite-image, gemini-3.1-flash-lite-preview, gemini-3.1-flash-tts-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-3.8-flash-lite-tts, gemini-3.8-flash-tts, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, gemini-flash-latest, gemini-flash-lite-latest, gemini-nano-banana-2.1, gemini-nano-banana-3, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-pro-latest, gemini-robotics-er-2-preview, gemma-4-26b-a4b-it, gemma-4-31b-it, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5, nano-banana-pro-preview
-Using Gemini model: gemini-3.8-flash
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-!! generation failed for 2026-12-10: HTTP Error 503: Service Unavailable
 == Freitag, 11. Dezember 2026  special=None
+Gemini models: antigravity-preview-05-2026, antigravity-preview-09-2026, antigravity-preview-latest, deep-research-max-preview-04-2026, deep-research-preview-04-2026, gemini-2.5-computer-use-preview-10-2025, gemini-2.5-flash, gemini-2.5-flash-image, gemini-2.5-flash-lite, gemini-2.5-flash-preview-tts, gemini-2.5-pro, gemini-2.5-pro-preview-tts, gemini-3-flash-preview, gemini-3-pro-image, gemini-3-pro-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-image-preview, gemini-3.1-flash-lite, gemini-3.1-flash-lite-image, gemini-3.1-flash-lite-preview, gemini-3.1-flash-tts-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-3.8-flash-lite-tts, gemini-3.8-flash-tts, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, gemini-flash-latest, gemini-flash-lite-latest, gemini-nano-banana-2.1, gemini-nano-banana-3, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-pro-latest, gemini-robotics-er-2-preview, gemini-transcribe-1, gemma-4-26b-a4b-it, gemma-4-31b-it, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5, nano-banana-pro-preview
+Using Gemini model: gemini-3.8-flash
+[gemini gemini-3.8-flash] in=4495 out=2766
+  drop weather: kaelte Väterchen Frost malt Eisblumen an die Scheiben. Kuschel dich
+[gemini gemini-3.8-flash] in=1454 out=214
+  fix 8: Für heute ist alles getan. Lass los, was war, und freue dich im Traum auf die Ruhe, die du dir so sehr verdient hast.  ->  Für heute ist alles getan. Lass los, was war, und finde im Schlaf die Ruhe, die du dir so sehr verdient hast.
+  fix 11: Schließe die Augen und überlass dem Schlummer die Regie. Morgen bringt das Leben wieder neue frische Farben hervor.  ->  Schließe die Augen und überlass dem Schlummer die Regie. Morgen bringt das Leben wieder neue, frische Farben hervor.
+  fix 24: Graue Wolken sind nur die Einladung, es sich drinnen behaglich zu machen. Bring einfach dein eigenes Licht zum Leuchten.  ->  Graue Wolken sind nur eine Einladung, es sich drinnen behaglich zu machen. Bring einfach dein eigenes Licht zum Leuchten.
+  fix 32: Der Wind pustet die alten Sorgen einfach fort! Stell dich kurz hinein, nimm frischen Schwung und lass dich beleben.  ->  Der Wind pustet die alten Sorgen einfach fort! Stell dich kurz in den Wind, nimm frischen Schwung und lass dich beleben.
+   saved 22 quotes, 15 weather
+== Samstag, 12. Dezember 2026  special=None
 HTTP 503: {
   "error": {
     "code": 503,
@@ -35,6 +18,7 @@ HTTP 503: {
   }
 }
 
+[gemini gemini-3.8-flash] in=4534 out=2786
 HTTP 503: {
   "error": {
     "code": 503,
@@ -43,44 +27,18 @@ HTTP 503: {
   }
 }
 
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-!! generation failed for 2026-12-11: HTTP Error 503: Service Unavailable
-photos: coffee cup morning
+[gemini gemini-3.8-flash] in=1505 out=173
+  reject: {'i': 21, 'reason': "Weitverbreitetes, altbekanntes Zitat ('Freunde sind wie Sterne...'), daher nicht originell."}
+  fix 7: Die Welt da draußen hält ihren Atem an. Zeit, alle To-do-Listen zu vergessen und wohlig in die Kissen zu sinken.  ->  Die Welt da draußen hält den Atem an. Zeit, alle To-do-Listen zu vergessen und wohlig in die Kissen zu sinken.
+  fix 36: Klirrender Frost lässt die Luft glasklar werden. Mütze auf, Schal umwickeln und die herrlich frische Kälte einatmen!  ->  Klirrender Frost lässt die Luft glasklar werden. Mütze auf, Schal um und die herrlich frische Kälte einatmen!
+   saved 21 quotes, 16 weather
+photos: umbrella rain street
    skip download: HTTP Error 403: Forbidden
-photos: rain window drops
    skip download: HTTP Error 403: Forbidden
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-!! photos failed: HTTP Error 503: Service Unavailable
+   skip download: HTTP Error 403: Forbidden
+   skip download: HTTP Error 403: Forbidden
+photos: foggy forest morning
+[gemini gemini-3.8-flash] in=1410 out=58
 landing: index.html
 legal: datenschutz.html + impressum.html
-feed: 12 days, 273 quotes, 240 weather, 33 photos
+feed: 14 days, 316 quotes, 240 weather, 33 photos
