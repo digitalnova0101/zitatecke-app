@@ -5279,10 +5279,400 @@
      "date": "2026-12-14"
     }
    ]
+  },
+  "2026-12-15": {
+   "date": "2026-12-15",
+   "special": null,
+   "quotes": [
+    {
+     "id": "ai20261215_guten_morgen_1",
+     "category": "guten_morgen",
+     "text": "Der Tag schlägt behutsam die Augen auf. Mach dir einen feinen Tee und lass dich von der Morgenruhe beflügeln.",
+     "heading": "Guten Morgen",
+     "mood": "kaffee",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "ai20261215_guten_morgen_2",
+     "category": "guten_morgen",
+     "text": "Ein zarter Lichtstreifen huscht übers Parkett. Zieh die Vorhänge auf und begrüße diesen Tag mit heiterem Herzen.",
+     "heading": "Schöner Start",
+     "mood": "sonnenaufgang",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "ai20261215_guten_morgen_3",
+     "category": "guten_morgen",
+     "text": "Möge dir heute jede kleine Aufgabe mühelos von der Hand gehen. Hab einen beschwingten Vormittag!",
+     "heading": "Guten Morgen",
+     "mood": "blumen",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "ai20261215_guten_morgen_4",
+     "category": "guten_morgen",
+     "text": "Frische Winterluft vor dem Fenster, sanfte Wärme in der Stube: So beginnt ein rundum gelungener Tag. ☕",
+     "heading": "Frisch erwacht",
+     "mood": "winter",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "ai20261215_guten_morgen_5",
+     "category": "guten_morgen",
+     "text": "Komm in deinem ganz eigenen Tempo in Gang. Die Welt wartet geduldig, bis du bereit für sie bist.",
+     "heading": "Sanfter Morgen",
+     "mood": "himmel",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "ai20261215_guten_morgen_6",
+     "category": "guten_morgen",
+     "text": "Ein kleiner Morgengruß schleicht sich zu dir, um dir ein Lächeln auf die Lippen zu zaubern.",
+     "heading": "Liebe Grüße",
+     "mood": "herz",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "ai20261215_gute_nacht_1",
+     "category": "gute_nacht",
+     "text": "Lass die Geschehnisse des Tages sanft ziehen. In der Stille dieser Nacht findest du neue Geborgenheit.",
+     "heading": "Gute Nacht",
+     "mood": "nacht",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "ai20261215_gute_nacht_2",
+     "category": "gute_nacht",
+     "text": "Draußen ruht die Winternacht, drinnen hüllt dich dein Kissen weich ein. Träume etwas Wundervolles! 🌙",
+     "heading": "Süße Träume",
+     "mood": "mond",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "ai20261215_gute_nacht_3",
+     "category": "gute_nacht",
+     "text": "Schalte die Nachttischlampe aus und lausche dem ruhigen Takt deines Atems. Hab eine behütete Nacht.",
+     "heading": "Schlaf schön",
+     "mood": "sterne",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "ai20261215_gute_nacht_4",
+     "category": "gute_nacht",
+     "text": "Für heute ist die Arbeit getan und der Feierabend wohlverdient. Schenke deinen Sinnen vollkommene Ruhe.",
+     "heading": "Stille Nacht",
+     "mood": "kerzen",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "ai20261215_gute_nacht_5",
+     "category": "gute_nacht",
+     "text": "Ein funkelnder Nachthimmel deckt das Land zu. Schlaf ungestört und erwache morgen voller Tatkraft.",
+     "heading": "Gute Nacht",
+     "mood": "mond",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "ai20261215_gute_nacht_6",
+     "category": "gute_nacht",
+     "text": "Atme den Frieden des Abends ein und spüre, wie gut es tut, einfach nur da zu sein. Schlaf wohl.",
+     "heading": "Träum süß",
+     "mood": "nacht",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "ai20261215_motivation_1",
+     "category": "motivation",
+     "text": "Es sind oft die kleinen, stillen Schritte, die dich sicher ans ersehnte Ziel führen. Vertraue deinem Weg.",
+     "heading": "Hab Mut",
+     "mood": "natur",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "ai20261215_motivation_2",
+     "category": "motivation",
+     "text": "Glaube an das, was in dir steckt, selbst wenn der Wind dir mal kurz von vorne ins Gesicht weht. 🌿",
+     "heading": "Innere Kraft",
+     "mood": "wald",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "ai20261215_motivation_3",
+     "category": "motivation",
+     "text": "Jeder neue Augenblick birgt die Chance, dem eigenen Herzen wieder ein Stückchen näher zu sein.",
+     "heading": "Neuer Mut",
+     "mood": "sonnenaufgang",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "ai20261215_motivation_4",
+     "category": "motivation",
+     "text": "Vergleiche deinen Weg nicht mit dem anderer. Deine Geschichte ist einzigartig und voller wertvoller Momente.",
+     "heading": "Dein Weg",
+     "mood": "berge",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "ai20261215_motivation_5",
+     "category": "motivation",
+     "text": "Ausdauer bedeutet nicht, keine Zweifel zu kennen, sondern trotz aller Fragen tapfer weiterzugehen.",
+     "heading": "Blick nach vorn",
+     "mood": "himmel",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "ai20261215_wochentage_1",
+     "category": "wochentage",
+     "text": "Der Dienstag bringt uns gut in Schwung! Nimm die Aufgaben des Tages gelassen und mit Zuversicht an.",
+     "heading": "Schönen Dienstag",
+     "mood": "kaffee",
+     "date": "2026-12-15",
+     "tag": "dienstag"
+    },
+    {
+     "id": "ai20261215_wochentage_2",
+     "category": "wochentage",
+     "text": "Der Montag liegt hinter uns, die Woche nimmt Fahrt auf. Mach dir einen gemütlichen Dienstag!",
+     "heading": "Froher Dienstag",
+     "mood": "winter",
+     "date": "2026-12-15",
+     "tag": "dienstag"
+    },
+    {
+     "id": "ai20261215_wochentage_3",
+     "category": "wochentage",
+     "text": "Ein sonniger Gruß, die Wochenmitte ist in Sicht: Lass dich an diesem Dienstag von nichts aus der Ruhe bringen. ☕",
+     "heading": "Dienstagsgruß",
+     "mood": "sonnenaufgang",
+     "date": "2026-12-15",
+     "tag": "dienstag"
+    },
+    {
+     "id": "ai20261215_freundschaft_1",
+     "category": "freundschaft",
+     "text": "Menschen, die einem ohne viele Worte guttun, sind das größte Geschenk. Schön, dass es dich gibt!",
+     "heading": "Von Herzen",
+     "mood": "herz",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  "2026-12-16": {
+   "date": "2026-12-16",
+   "special": null,
+   "quotes": [
+    {
+     "id": "ai20261216_guten_morgen_1",
+     "category": "guten_morgen",
+     "text": "Die Sterne verblassen und das Morgenlicht übernimmt leise die Regie. Nimm dir Zeit für den ersten Schluck und beginne deinen Tag unbeschwert.",
+     "heading": "Guten Morgen",
+     "mood": "kaffee",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "ai20261216_guten_morgen_2",
+     "category": "guten_morgen",
+     "text": "Ein neuer Tag breitet sich wie ein unbeschriebenes Blatt vor dir aus. Fülle die ersten Zeilen mit Gelassenheit und Freude.",
+     "heading": "Schönen Start",
+     "mood": "sonnenaufgang",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "ai20261216_guten_morgen_3",
+     "category": "guten_morgen",
+     "text": "Kuschelige Pantoffeln an, den Blick ins Freie gerichtet und tief durchgeatmet: So fängt ein Tag an, der dir guttun möchte.",
+     "heading": "Herzlicher Morgengruß",
+     "mood": "winter",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "ai20261216_guten_morgen_4",
+     "category": "guten_morgen",
+     "text": "Während die Welt erwacht, schicke ich dir die herzlichsten Gedanken. Möge dir heute jede kleine Begegnung ein Lächeln schenken. ☕",
+     "heading": "Fröhlicher Morgen",
+     "mood": "kaffee",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "ai20261216_guten_morgen_5",
+     "category": "guten_morgen",
+     "text": "Lass die Müdigkeit ziehen und spüre die klare Energie des neuen Morgens. Auf dich warten heute lauter angenehme Momente.",
+     "heading": "Frischer Auftakt",
+     "mood": "himmel",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "ai20261216_guten_morgen_6",
+     "category": "guten_morgen",
+     "text": "Der Tag klopft leise an und bringt frische Zuversicht mit. Streck dich genüsslich und geh mit leichtem Schritt hinein.",
+     "heading": "Aufgewacht und gelächelt",
+     "mood": "sonnenaufgang",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "ai20261216_gute_nacht_1",
+     "category": "gute_nacht",
+     "text": "Die Unruhe weicht der Geborgenheit der Nacht. Lass alles los, was dich heute beschäftigt hat, und schlafe tief und fest.",
+     "heading": "Gute Nacht",
+     "mood": "nacht",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "ai20261216_gute_nacht_2",
+     "category": "gute_nacht",
+     "text": "Hinter den Scheiben herrscht lautlose Winternacht. Kuschele dich tief ins Kissen und träume von leuchtenden Momenten.",
+     "heading": "Schlaf schön",
+     "mood": "winter",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "ai20261216_gute_nacht_3",
+     "category": "gute_nacht",
+     "text": "Das Haus wird still, die Gedanken dürfen ausruhen. Ich wünsche dir einen ruhigen Schlummer bis zum hellen Morgen. 🌙",
+     "heading": "Sanfte Träume",
+     "mood": "mond",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "ai20261216_gute_nacht_4",
+     "category": "gute_nacht",
+     "text": "Schließe die Augen und vertraue darauf, dass der morgige Tag gut wird. Für heute hast du dein Bestes gegeben.",
+     "heading": "Friedvolle Ruh",
+     "mood": "sterne",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "ai20261216_gute_nacht_5",
+     "category": "gute_nacht",
+     "text": "Ein samtener Schleier legt sich über die Welt. Schenke deinem Geist eine Pause und gleite behutsam hinüber in den Schlaf.",
+     "heading": "Süße Nachtruhe",
+     "mood": "nacht",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "ai20261216_gute_nacht_6",
+     "category": "gute_nacht",
+     "text": "Kerzenflammen verlöschen, die Müdigkeit siegt ganz sanft. Erhole dich rundum und wache morgen erfrischt wieder auf.",
+     "heading": "Träum etwas Feines",
+     "mood": "kerzen",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "ai20261216_motivation_1",
+     "category": "motivation",
+     "text": "Manchmal braucht es keine großen Sprünge, um voranzukommen. Ein einziger, ehrlicher Schritt in deinem Tempo reicht völlig aus.",
+     "heading": "Innere Stärke",
+     "mood": "berge",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "ai20261216_motivation_2",
+     "category": "motivation",
+     "text": "Dein Wert hängt nicht davon ab, wie viel du schaffst, sondern davon, mit wie viel Liebe du deine Stunden gestaltest. 🌿",
+     "heading": "Blick nach vorn",
+     "mood": "natur",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "ai20261216_motivation_3",
+     "category": "motivation",
+     "text": "Zweifel sind wie Nebel am Morgen: Sobald du losgehst und die ersten Schritte wagst, lösen sie sich von ganz allein auf.",
+     "heading": "Glaube an dich",
+     "mood": "wald",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "ai20261216_motivation_4",
+     "category": "motivation",
+     "text": "Höre auf das leise Klopfen deines Herzens. Es kennt die richtige Richtung oft viel besser als der lauteste Gedanke.",
+     "heading": "Mutig voran",
+     "mood": "herz",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "ai20261216_motivation_5",
+     "category": "motivation",
+     "text": "Es liegt eine stille Kraft darin, einfach darauf zu vertrauen, dass sich am Ende alles zu einem stimmigen Ganzen fügt.",
+     "heading": "Zuversicht tanken",
+     "mood": "himmel",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "ai20261216_wochentage_1",
+     "category": "wochentage",
+     "text": "Die Wochenmitte ist erreicht! Schau kurz zurück auf das, was schon geschafft ist, und nimm den Rest der Woche mit heiterer Gelassenheit.",
+     "heading": "Schönen Mittwoch",
+     "mood": "kaffee",
+     "date": "2026-12-16",
+     "tag": "mittwoch"
+    },
+    {
+     "id": "ai20261216_wochentage_2",
+     "category": "wochentage",
+     "text": "Der Mittwoch schlägt die Brücke zum Wochenende. Mach dir den Tag angenehm, gönn dir eine Pause und lächle der zweiten Wochenhälfte zu. ☕",
+     "heading": "Bergfest-Grüße",
+     "mood": "winter",
+     "date": "2026-12-16",
+     "tag": "mittwoch"
+    },
+    {
+     "id": "ai20261216_wochentage_3",
+     "category": "wochentage",
+     "text": "Halbzeit! Lass dich heute von nichts hetzen. Geh die Dinge gemütlich an und freue dich auf einen entspannten Feierabend.",
+     "heading": "Mittwochsfreude",
+     "mood": "kerzen",
+     "date": "2026-12-16",
+     "tag": "mittwoch"
+    },
+    {
+     "id": "ai20261216_freundschaft_1",
+     "category": "freundschaft",
+     "text": "Ein kurzer Gruß soll dir sagen, wie froh ich bin, dich an meiner Seite zu wissen. Danke für deine wertvolle Freundschaft!",
+     "heading": "Von Herzen",
+     "mood": "herz",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "ai20261216_freundschaft_2",
+     "category": "freundschaft",
+     "text": "Egal wie weit der Weg zwischen uns ist: Im Herzen bist du mir immer ganz nah. Pass gut auf dich auf und hab einen wunderbaren Tag.",
+     "heading": "Schön, dass es dich gibt",
+     "mood": "blumen",
+     "date": "2026-12-16"
+    }
+   ]
   }
  },
  "weather": {
   "sonne": [
+   {
+    "id": "aiw20261216_sonne_1",
+    "text": "Wenn die Sonne so herrlich strahlt, hebt sich die Stimmung ganz von allein. Lass dir die warmen Strahlen auf die Nase scheinen. ☀️",
+    "heading": "Sonniger Tag",
+    "mood": "natur",
+    "date": "2026-12-16"
+   },
+   {
+    "id": "aiw20261216_sonne_0",
+    "text": "Die Sonne scheint vom strahlend blauen Himmel und wärmt das Gemüt. Schnapp dir eine Portion frische Luft und genieß das helle Licht!",
+    "heading": "Goldene Strahlen",
+    "mood": "himmel",
+    "date": "2026-12-16"
+   },
+   {
+    "id": "aiw20261215_sonne_1",
+    "text": "Blauer Himmel und goldene Strahlen: Hol dir eine Portion Frische und lass die Seele baumeln. ☀️",
+    "heading": "Sonnenschein",
+    "mood": "himmel",
+    "date": "2026-12-15"
+   },
+   {
+    "id": "aiw20261215_sonne_0",
+    "text": "Das Sonnenlicht strahlt vom Himmel und schenkt uns pure Energie. Genieß diesen herrlichen Tag im Freien!",
+    "heading": "Sonniger Tag",
+    "mood": "sonnenaufgang",
+    "date": "2026-12-15"
+   },
    {
     "id": "aiw20261214_sonne_1",
     "text": "Wenn der Himmel so blau lacht, hebt sich das Gemüt wie von selbst. Genieße jeden warmen Strahl auf deinem Gesicht.",
@@ -5664,6 +6054,34 @@
   ],
   "wolken": [
    {
+    "id": "aiw20261216_wolken_3",
+    "text": "Ein grauer Himmel dämpft das Licht und schenkt Ruhe. Nimm dir heute ganz bewusst Zeit für die Dinge, die dir daheim Freude bereiten.",
+    "heading": "Wolkig und still",
+    "mood": "himmel",
+    "date": "2026-12-16"
+   },
+   {
+    "id": "aiw20261216_wolken_2",
+    "text": "Dicke Wolken hängen am Himmel, doch drinnen machen wir es uns umso behaglicher. Wolkentage laden zum Träumen und Ausruhen ein.",
+    "heading": "Graue Gemütlichkeit",
+    "mood": "kerzen",
+    "date": "2026-12-16"
+   },
+   {
+    "id": "aiw20261215_wolken_3",
+    "text": "Der Himmel zieht sich zu, doch im Herzen bleibt es hell. Mach das Beste aus diesem ruhigen Wolkentag.",
+    "heading": "Trübe Aussicht",
+    "mood": "himmel",
+    "date": "2026-12-15"
+   },
+   {
+    "id": "aiw20261215_wolken_2",
+    "text": "Ein graues Wolkenkleid liegt über den Dächern. Zeit, es sich drinnen mit Kerzenlicht gemütlich zu machen.",
+    "heading": "Wolkengruß",
+    "mood": "kerzen",
+    "date": "2026-12-15"
+   },
+   {
     "id": "aiw20261214_wolken_3",
     "text": "Draußen grau in grau, drinnen heimelig und warm. Der perfekte Tag für eine Tasse Tee und ein paar ruhige Gedanken.",
     "heading": "Wolkenverhangen",
@@ -6043,6 +6461,34 @@
    }
   ],
   "regen": [
+   {
+    "id": "aiw20261216_regen_5",
+    "text": "Draußen nass, drinnen kuschlig warm: Der Regen schenkt uns die beste Ausrede, heute einfach mal gar nichts tun zu müssen.",
+    "heading": "Herrliches Schmuddelwetter",
+    "mood": "regen",
+    "date": "2026-12-16"
+   },
+   {
+    "id": "aiw20261216_regen_4",
+    "text": "Es prasselt leise gegen die Scheiben. Schnapp dir eine kuschelige Decke, mach dir ein Heißgetränk und genieße die ruhige Melodie des Regens.",
+    "heading": "Regentropfen",
+    "mood": "regen",
+    "date": "2026-12-16"
+   },
+   {
+    "id": "aiw20261215_regen_5",
+    "text": "Die Natur trinkt sich satt am frischen Regen. Lass die Hektik draußen und mach es dir behaglich. 🌧️",
+    "heading": "Regengruß",
+    "mood": "regen",
+    "date": "2026-12-15"
+   },
+   {
+    "id": "aiw20261215_regen_4",
+    "text": "Wenn die Tropfen sanft ans Glas klopfen, hilft nur eine warme Decke und ein gutes Buch. Gemütlichen Tag!",
+    "heading": "Regenzeit",
+    "mood": "regen",
+    "date": "2026-12-15"
+   },
    {
     "id": "aiw20261214_regen_5",
     "text": "Regen wäscht den Staub fort und schenkt der Natur neue Kraft. Zieh die Stiefel an oder mach es dir auf dem Sofa bequem! 🌧️",
@@ -6424,6 +6870,34 @@
   ],
   "schnee": [
    {
+    "id": "aiw20261216_schnee_7",
+    "text": "Eine frische Schneedecke dämpft jeden Schritt. Wie gut das tut, die Welt einmal so ruhig, hell und verzaubert zu sehen.",
+    "heading": "Winterwunder",
+    "mood": "schnee",
+    "date": "2026-12-16"
+   },
+   {
+    "id": "aiw20261216_schnee_6",
+    "text": "Flocken tanzen vom Himmel und hüllen die Welt in samtiges Weiß. Atme die kühle Stille ein und genieße diese friedliche Winterstimmung. ❄️",
+    "heading": "Weißer Zauber",
+    "mood": "schnee",
+    "date": "2026-12-16"
+   },
+   {
+    "id": "aiw20261215_schnee_7",
+    "text": "Ein zarter weißer Schleier deckt die Landschaft zu. Zieh die warmen Stiefel an und atme die frische Winterluft!",
+    "heading": "Winterpracht",
+    "mood": "winter",
+    "date": "2026-12-15"
+   },
+   {
+    "id": "aiw20261215_schnee_6",
+    "text": "Lautlose Flocken verwandeln die Welt in ein weißes Märchen. Genieße diesen stillen Winterzauber draußen.",
+    "heading": "Schneetreiben",
+    "mood": "schnee",
+    "date": "2026-12-15"
+   },
+   {
     "id": "aiw20261214_schnee_7",
     "text": "Der Schnee knirscht unter den Sohlen und verwandelt alles in pure Stille. Ein herrlicher Anblick, der das Herz erwärmt.",
     "heading": "Flockentanz",
@@ -6789,6 +7263,34 @@
    }
   ],
   "nebel": [
+   {
+    "id": "aiw20261216_nebel_9",
+    "text": "Wenn der Nebel die Konturen verwischt, wird der Tag ganz leise. Finde deinen eigenen, ruhigen Rhythmus im Schutz des Graus.",
+    "heading": "Stiller Dunst",
+    "mood": "nebel",
+    "date": "2026-12-16"
+   },
+   {
+    "id": "aiw20261216_nebel_8",
+    "text": "Die Welt hüllt sich in geheimnisvolle Schleier. Lass dich vom Nebel dazu einladen, heute einen Gang herunterzuschalten.",
+    "heading": "Nebelzauber",
+    "mood": "nebel",
+    "date": "2026-12-16"
+   },
+   {
+    "id": "aiw20261215_nebel_9",
+    "text": "Grauer Dunst dämpft alle Geräusche. Ein wunderbarer Tag, um sich ganz auf das eigene Wohlbefinden zu besinnen.",
+    "heading": "Stiller Nebel",
+    "mood": "wald",
+    "date": "2026-12-15"
+   },
+   {
+    "id": "aiw20261215_nebel_8",
+    "text": "Dichte Nebelschwaden hüllen die Umgebung in geheimnisvolles Schweigen. Die Welt wirkt herrlich still und verzaubert.",
+    "heading": "Nebeltag",
+    "mood": "nebel",
+    "date": "2026-12-15"
+   },
    {
     "id": "aiw20261214_nebel_9",
     "text": "Wenn die Konturen verschwimmen, wird der Geist ganz ruhig. Lass die Eile draußen und genieße die Sanftheit dieses Tages.",
@@ -7170,6 +7672,34 @@
   ],
   "wind": [
    {
+    "id": "aiw20261216_wind_11",
+    "text": "Draußen pfeift der Wind um die Ecken. Halte die Mütze fest, lass dir die Frische um die Nase wehen und genieße danach die Wärme drinnen.",
+    "heading": "Stürmische Grüße",
+    "mood": "meer",
+    "date": "2026-12-16"
+   },
+   {
+    "id": "aiw20261216_wind_10",
+    "text": "Der Wind pustet die Gedanken frei und fegt den Kopf einmal kräftig durch. Schal fest umbinden und die Frische tief einatmen!",
+    "heading": "Frische Brise",
+    "mood": "natur",
+    "date": "2026-12-16"
+   },
+   {
+    "id": "aiw20261215_wind_11",
+    "text": "Lass dich von einer kräftigen Brise durchpusten und spüre, wie der Kopf herrlich frei wird. 💨",
+    "heading": "Frischer Wind",
+    "mood": "natur",
+    "date": "2026-12-15"
+   },
+   {
+    "id": "aiw20261215_wind_10",
+    "text": "Der Wind braust um die Ecken und wirbelt die Gedanken durcheinander. Gut festhalten und warm einpacken!",
+    "heading": "Stürmische Grüße",
+    "mood": "meer",
+    "date": "2026-12-15"
+   },
+   {
     "id": "aiw20261214_wind_11",
     "text": "Draußen tobt der Wind durch die Wipfel, drinnen bleibt es herrlich warm. Lass dich heute von nichts aus der Bahn werfen.",
     "heading": "Stürmische Grüße",
@@ -7543,6 +8073,27 @@
   ],
   "hitze": [
    {
+    "id": "aiw20261216_hitze_13",
+    "text": "Wenn die Sommerhitze flirrt, hilft nur eines: Füße hochlegen, die Wärme annehmen und jeden kühlen Luftzug feiern.",
+    "heading": "Heiße Stunden",
+    "mood": "meer",
+    "date": "2026-12-16"
+   },
+   {
+    "id": "aiw20261216_hitze_12",
+    "text": "Das Thermometer klettert munter nach oben! Such dir ein kühles Plätzchen im Schatten, trink reichlich Wasser und mach heute alles ganz gemächlich.",
+    "heading": "Sommerliche Hitze",
+    "mood": "sommer",
+    "date": "2026-12-16"
+   },
+   {
+    "id": "aiw20261215_hitze_12",
+    "text": "Heiße Luft flirrt über dem Asphalt. Schalte zwei Gänge zurück, gönn dir ein Eis und mach ganz langsam.",
+    "heading": "Heißer Tag",
+    "mood": "meer",
+    "date": "2026-12-15"
+   },
+   {
     "id": "aiw20261214_hitze_13",
     "text": "Bei dieser Hitze hilft nur, ein kühles Getränk zu trinken und die Seele baumeln zu lassen. Komm gut und erfrischt durch die heißen Stunden.",
     "heading": "Sommerhitze",
@@ -7887,6 +8438,34 @@
    }
   ],
   "kaelte": [
+   {
+    "id": "aiw20261216_kaelte_15",
+    "text": "Draußen beißt die Kälte in die Wangen, doch drinnen wärmt das Herz. Pass gut auf dich auf und mach es dir so richtig mollig.",
+    "heading": "Väterchen Frost",
+    "mood": "winter",
+    "date": "2026-12-16"
+   },
+   {
+    "id": "aiw20261216_kaelte_14",
+    "text": "Eiskristalle funkeln an den Fenstern und der Frost knirscht unter den Sohlen. Warm einpacken und die frische Winterluft genießen!",
+    "heading": "Klirrender Frost",
+    "mood": "winter",
+    "date": "2026-12-16"
+   },
+   {
+    "id": "aiw20261215_kaelte_14",
+    "text": "Väterchen Frost hat die Regie übernommen. Umso schöner fühlt sich die behagliche Wärme daheim an. ❄️",
+    "heading": "Frostiger Tag",
+    "mood": "winter",
+    "date": "2026-12-15"
+   },
+   {
+    "id": "aiw20261215_kaelte_13",
+    "text": "Klirrende Kälte lässt den Atem gefrieren. Schal fest umbinden, Handschuhe an und warm durch den Tag kommen!",
+    "heading": "Eisige Kälte",
+    "mood": "winter",
+    "date": "2026-12-15"
+   },
    {
     "id": "aiw20261214_kaelte_15",
     "text": "Draußen beißt die Kälte, doch drinnen wärmt die Gemütlichkeit. Ein heißer Tee und warme Socken machen diesen Tag perfekt. ❄️",
@@ -8261,6 +8840,34 @@
   ]
  },
  "photos": [
+  {
+   "id": "ph_f519b82d77",
+   "file": "photos/ph_f519b82d77.jpg",
+   "tags": [
+    "mond",
+    "nacht"
+   ],
+   "dim": 0.1,
+   "source": "https://live.staticflickr.com/65535/48303504101_1931b45e49_b.jpg",
+   "page": "https://www.flickr.com/photos/171425013@N02/48303504101",
+   "credit": "GeorgeTan#2...INACTIVE NOW",
+   "license": "PDM",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "ph_d9fc9838e5",
+   "file": "photos/ph_d9fc9838e5.jpg",
+   "tags": [
+    "mond",
+    "nacht"
+   ],
+   "dim": 0.1,
+   "source": "https://live.staticflickr.com/968/41779879742_b0909bbee8_b.jpg",
+   "page": "https://www.flickr.com/photos/151036289@N02/41779879742",
+   "credit": "Moonboy.",
+   "license": "CC0",
+   "added": "2026-12-15"
+  },
   {
    "id": "ph_d27139541c",
    "file": "photos/ph_d27139541c.jpg",
