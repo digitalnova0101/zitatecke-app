@@ -1,42 +1,16 @@
-== Donnerstag, 17. Dezember 2026  special=None
+skip (already have): 2026-12-18
+== Samstag, 19. Dezember 2026  special=None
 Gemini models: antigravity-preview-05-2026, antigravity-preview-09-2026, antigravity-preview-latest, deep-research-max-preview-04-2026, deep-research-preview-04-2026, gemini-2.5-computer-use-preview-10-2025, gemini-2.5-flash, gemini-2.5-flash-image, gemini-2.5-flash-lite, gemini-2.5-flash-preview-tts, gemini-2.5-pro, gemini-2.5-pro-preview-tts, gemini-3-flash-preview, gemini-3-pro-image, gemini-3-pro-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-image-preview, gemini-3.1-flash-lite, gemini-3.1-flash-lite-image, gemini-3.1-flash-lite-preview, gemini-3.1-flash-tts-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-3.8-flash-lite-tts, gemini-3.8-flash-tts, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, gemini-flash-latest, gemini-flash-lite-latest, gemini-nano-banana-2.1, gemini-nano-banana-3, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-pro-latest, gemini-robotics-er-2-preview, gemini-transcribe-1, gemma-4-26b-a4b-it, gemma-4-31b-it, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5, lyria-4, nano-banana-pro-preview
 Using Gemini model: gemini-3.8-flash
-!! generation failed for 2026-12-17: The read operation timed out
-== Freitag, 18. Dezember 2026  special=None
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[gemini gemini-3.8-flash] in=4535 out=2828
-  drop weather: hitze Das Thermometer klettert munter nach oben! Such dir ein kühl
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[gemini gemini-3.8-flash] in=1518 out=139
-  fix 25: Wolken sind wie dicke Kissen am Himmel. Lass dich vom Grau nicht trüben, sondern mach es dir daheim so richtig behaglich.  ->  Wolken sind wie dicke Kissen am Himmel. Lass dir die Laune vom Grau nicht trüben, sondern mach es dir daheim so richtig behaglich.
-  fix 26: Horch mal, wie die Tropfen an die Fensterscheibe klopfen. Ein perfekter Tag, um einzukuscheln und die Seele baumeln zu lassen.  ->  Horch mal, wie die Tropfen an die Fensterscheibe klopfen. Ein perfekter Tag, um sich einzukuscheln und die Seele baumeln zu lassen.
-  fix 29: Der erste Schnee verwandelt die Landschaft in ein stilles Wintermärchen. Zieh die Mütze tief ins Gesicht und genieß den Knirschschritt.  ->  Der erste Schnee verwandelt die Landschaft in ein stilles Wintermärchen. Zieh die Mütze tief ins Gesicht und genieß jeden knirschenden Schritt.
-   saved 22 quotes, 15 weather
-photos: spring blossom tree
+[gemini gemini-3.8-flash] in=4556 out=2723
+[gemini gemini-3.8-flash] in=1463 out=6
+   saved 22 quotes, 16 weather
+photos: forest light
    skip download: HTTP Error 403: Forbidden
    skip download: HTTP Error 403: Forbidden
    skip download: HTTP Error 403: Forbidden
-   skip download: HTTP Error 403: Forbidden
-   skip download: HTTP Error 403: Forbidden
-photos: summer field sun
-   skip download: HTTP Error 403: Forbidden
-   skip download: HTTP Error 403: Forbidden
-[gemini gemini-3.8-flash] in=5835 out=265
-   + ph_726eb5ebbb ['blumen', 'sommer', 'natur'] score=7
+photos: blue sky clouds
+[gemini gemini-3.8-flash] in=6923 out=316
 landing: index.html
 legal: datenschutz.html + impressum.html
-feed: 15 days, 337 quotes, 240 weather, 36 photos
+feed: 16 days, 359 quotes, 240 weather, 36 photos
