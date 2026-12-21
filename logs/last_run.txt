@@ -1,20 +1,30 @@
-== Sonntag, 20. Dezember 2026  special={'name': '4. Advent', 'heading': 'Schönen 4. Advent', 'mood': 'kerzen', 'tone': 'besinnlich, gemütlich'}
+skip (already have): 2026-12-21
+== Dienstag, 22. Dezember 2026  special=None
 Gemini models: antigravity-preview-05-2026, antigravity-preview-09-2026, antigravity-preview-latest, deep-research-max-preview-04-2026, deep-research-preview-04-2026, gemini-2.5-computer-use-preview-10-2025, gemini-2.5-flash, gemini-2.5-flash-image, gemini-2.5-flash-lite, gemini-2.5-flash-preview-tts, gemini-2.5-pro, gemini-2.5-pro-preview-tts, gemini-3-flash-preview, gemini-3-pro-image, gemini-3-pro-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-image-preview, gemini-3.1-flash-lite, gemini-3.1-flash-lite-image, gemini-3.1-flash-lite-preview, gemini-3.1-flash-tts-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-3.8-flash-lite-tts, gemini-3.8-flash-tts, gemini-4-argon, gemini-4-carbon, gemini-4-helium, gemini-4-hydrogen, gemini-4-neon, gemini-flash-latest, gemini-flash-lite-latest, gemini-helium, gemini-nano-banana-2.1, gemini-nano-banana-3, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-pro-latest, gemini-robotics-er-2-preview, gemini-transcribe-1, gemma-4-26b-a4b-it, gemma-4-31b-it, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5, lyria-4, nano-banana-pro-preview
 Using Gemini model: gemini-3.8-flash
-!! generation failed for 2026-12-20: The read operation timed out
-== Montag, 21. Dezember 2026  special={'name': 'Winteranfang', 'heading': 'Hallo Winter', 'mood': 'schnee', 'tone': 'gemütlich'}
-[gemini gemini-3.8-flash] in=4580 out=3056
-[gemini gemini-3.8-flash] in=1634 out=228
-  reject: {'i': 13, 'reason': "Zu deutliche Anlehnung an das bekannte Mark-Twain-Zitat ('Gib jedem Tag die Chance, der schönste deines Lebens zu werden')."}
-  fix 3: Noch ist alles friedlich rundherum. Genieße die Stille des Morgens und mach dir heute einfach eine rundum feine Zeit.  ->  Noch ist alles friedlich ringsum. Genieße die Stille des Morgens und mach dir heute einfach eine rundum feine Zeit.
-  fix 10: Die Nacht deckt alles mit ihrem weichen Tuch zu. Tanke neue Lebensfreude im Schlaf und hab eine wunderbare Ruhe.  ->  Die Nacht deckt alles mit ihrem weichen Tuch zu. Tanke neue Lebensfreude im Schlaf und komm wunderbar zur Ruhe.
-  fix 40: Väterchen Frost hat die Landschaft verzaubert. Eisblumen blühen am Glas – zieh Mütze und Schal über und bleib schön warm!  ->  Väterchen Frost hat die Landschaft verzaubert. Eisblumen blühen am Glas – zieh Mütze und Schal an und bleib schön warm!
-   saved 25 quotes, 16 weather
-photos: coffee cup morning
+[gemini gemini-3.8-flash] in=4540 out=2668
+  drop weather: hitze Das Thermometer klettert unermüdlich nach oben! Such dir ein
+HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[gemini gemini-3.8-flash] in=1369 out=153
+  fix 18: Dienstag bringt Schwung in die Stube! Nimm dir zwischendurch eine kleine Auszeit und genieß die Stunden. ☕  ->  Der Dienstag bringt Schwung in die Stube! Nimm dir zwischendurch eine kleine Auszeit und genieß die Stunden. ☕
+  fix 21: Mit dir kann man lachen, schweigen und das Leben teilen. Danke für deine treue Freundschaft in allen Zeiten. 🌸  ->  Mit dir kann man lachen, schweigen und das Leben teilen. Danke für deine treue Freundschaft zu jeder Zeit. 🌸
+  fix 26: Das gleichmäßige Prasseln der Regentropfen hat etwas wunderbar Beruhigendes. Gönn dir heute eine extra Tasse Tee. ☕  ->  Das gleichmäßige Prasseln der Regentropfen hat etwas wunderbar Beruhigendes. Gönn dir heute eine Tasse Tee extra. ☕
+  fix 35: Väterchen Frost hat die Fenster verziert. Wickel dich fest in deinen Schal und wärme dich an schönen Gedanken.  ->  Väterchen Frost hat die Fenster verziert. Wickle dich fest in deinen Schal und wärme dich an schönen Gedanken.
+   saved 22 quotes, 15 weather
+photos: umbrella rain street
    skip download: HTTP Error 403: Forbidden
-photos: rain window drops
-[gemini gemini-3.8-flash] in=4713 out=205
-   + ph_679f633115 ['regen'] score=7
+   skip download: HTTP Error 403: Forbidden
+   skip download: HTTP Error 403: Forbidden
+   skip download: HTTP Error 403: Forbidden
+   skip download: HTTP Error 403: Forbidden
+photos: foggy forest morning
 landing: index.html
 legal: datenschutz.html + impressum.html
-feed: 17 days, 384 quotes, 240 weather, 37 photos
+feed: 18 days, 406 quotes, 240 weather, 37 photos
