@@ -1,62 +1,20 @@
-== Freitag, 25. Dezember 2026  special={'name': '1. Weihnachtsfeiertag', 'heading': 'Frohe Weihnachten', 'mood': 'kerzen', 'tone': 'besinnlich'}
+== Samstag, 26. Dezember 2026  special={'name': '2. Weihnachtsfeiertag', 'heading': 'Frohe Weihnachten', 'mood': 'winter', 'tone': 'gemütlich'}
 Gemini models: antigravity-preview-05-2026, antigravity-preview-09-2026, antigravity-preview-latest, deep-research-max-preview-04-2026, deep-research-preview-04-2026, gemini-2.5-computer-use-preview-10-2025, gemini-2.5-flash, gemini-2.5-flash-image, gemini-2.5-flash-lite, gemini-2.5-flash-preview-tts, gemini-2.5-pro, gemini-2.5-pro-preview-tts, gemini-3-flash-preview, gemini-3-pro-image, gemini-3-pro-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-image-preview, gemini-3.1-flash-lite, gemini-3.1-flash-lite-image, gemini-3.1-flash-lite-preview, gemini-3.1-flash-tts-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-3.8-flash-lite-tts, gemini-3.8-flash-tts, gemini-4-argon, gemini-4-carbon, gemini-4-helium, gemini-4-hydrogen, gemini-4-neon, gemini-flash-latest, gemini-flash-lite-latest, gemini-helium, gemini-nano-banana-2.1, gemini-nano-banana-3, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-pro-latest, gemini-robotics-er-2-preview, gemini-transcribe-1, gemma-4-26b-a4b-it, gemma-4-31b-it, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5, lyria-4, nano-banana-pro-preview
 Using Gemini model: gemini-3.8-flash
-[gemini gemini-3.8-flash] in=4588 out=2975
-[gemini gemini-3.8-flash] in=1561 out=315
-  reject: {'i': 12, 'reason': "Enthält das bekannte Sprichwort 'In der Ruhe liegt die Kraft'."}
-  fix 20: Freundschaften wie unsere sind wie eine sichere Insel im Alltagstrubel. Schön, dass wir diesen Weg gemeinsam gehen.  ->  Unsere Freundschaft ist wie eine sichere Insel im Alltagstrubel. Schön, dass wir diesen Weg gemeinsam gehen.
-  fix 21: Ein lieber Gedanke reist gerade zu dir, gefüllt mit Dankbarkeit für all unsere gemeinsamen Gespräche und Lacher. 🌸  ->  Ein lieber Gedanke reist gerade zu dir, gefüllt mit Dankbarkeit für all unsere gemeinsamen Gespräche und das viele Lachen. 🌸
-  fix 28: Ein grauer Himmel lädt dazu ein, es sich drinnen so richtig behaglich zu machen. Dreh die Lichter an und lehn dich zurück.  ->  Ein grauer Himmel lädt dazu ein, es sich drinnen so richtig behaglich zu machen. Mach die Lichter an und lehn dich zurück.
-  fix 29: Graue Wolkendecken dämpfen die Welt so wunderbar ab. Perfektes Wetter für ein gutes Buch und eine heiße Schokolade.  ->  Graue Wolkendecken hüllen die Welt so wunderbar ein. Perfektes Wetter für ein gutes Buch und eine heiße Schokolade.
-  fix 40: Draußen herrscht klirrende Kälte, doch drinnen wärmt das Herz. Schal umwerfen, tief durchatmen und die Frische spüren.  ->  Draußen herrscht klirrende Kälte, doch drinnen wärmt das Herz. Schal umbinden, tief durchatmen und die Frische spüren.
-   saved 25 quotes, 16 weather
-== Samstag, 26. Dezember 2026  special={'name': '2. Weihnachtsfeiertag', 'heading': 'Frohe Weihnachten', 'mood': 'winter', 'tone': 'gemütlich'}
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[gemini gemini-3.8-flash] in=4541 out=2153
-  drop weather: hitze Das Thermometer klettert steil nach oben! Such dir ein schat
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
 !! generation failed for 2026-12-26: The read operation timed out
-photos: full moon
-photos: starry night sky
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-!! photos failed: HTTP Error 503: Service Unavailable
+== Sonntag, 27. Dezember 2026  special=None
+[gemini gemini-3.8-flash] in=4509 out=2741
+  drop weather: hitze Das Thermometer klettert rasant nach oben! Such dir ein kühl
+[gemini gemini-3.8-flash] in=1432 out=229
+  fix 11: Ein zarter Gruß zur Schlafenszeit für dich. Leg die Sorgen beiseite, atme tief durch und gleite ganz geborgen hinüber.  ->  Ein zarter Gruß zur Schlafenszeit für dich. Leg die Sorgen beiseite, atme tief durch und gleite ganz geborgen in den Schlaf.
+  fix 14: Vergleiche deinen Weg nicht mit dem anderer. Deine eigene Geschichte hat ihren ganz besonderen Glanz, den nur du schreibst.  ->  Vergleiche deinen Weg nicht mit dem anderer. Deine eigene Geschichte hat ihren ganz besonderen Glanz, denn nur du schreibst sie.
+  fix 18: Sonntagsruh tut Herz und Seele gut. Lass alle Verpflichtungen heute Pause machen und genieße diesen freien Tag in vollen Zügen. ☕  ->  Sonntagsruhe tut Herz und Seele gut. Lass alle Verpflichtungen heute Pause machen und genieße diesen freien Tag in vollen Zügen. ☕
+  fix 34: Über 28 Grad laden dazu ein, jeden Gang zwei Stufen herunterzuschalten. Genieß die Wärme am besten ganz im Schatten. 🌿  ->  Über 28 Grad laden dazu ein, gleich zwei Gänge herunterzuschalten. Genieß die Wärme am besten ganz im Schatten. 🌿
+   saved 22 quotes, 15 weather
+photos: sea waves beach
+   skip download: HTTP Error 403: Forbidden
+photos: mountain landscape
+!! photos failed: The read operation timed out
 landing: index.html
 legal: datenschutz.html + impressum.html
-feed: 16 days, 367 quotes, 240 weather, 37 photos
+feed: 17 days, 389 quotes, 240 weather, 37 photos
