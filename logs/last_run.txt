@@ -1,32 +1,13 @@
-== Dienstag, 29. Dezember 2026  special=None
+skip (already have): 2026-12-30
+== Donnerstag, 31. Dezember 2026  special={'name': 'Silvester', 'heading': 'Guten Rutsch', 'mood': 'feier', 'tone': 'fröhlich, dankbar'}
 Gemini models: antigravity-preview-05-2026, antigravity-preview-09-2026, antigravity-preview-latest, deep-research-max-preview-04-2026, deep-research-preview-04-2026, gemini-2.5-computer-use-preview-10-2025, gemini-2.5-flash, gemini-2.5-flash-image, gemini-2.5-flash-lite, gemini-2.5-flash-preview-tts, gemini-2.5-pro, gemini-2.5-pro-preview-tts, gemini-3-flash-preview, gemini-3-pro-image, gemini-3-pro-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-image-preview, gemini-3.1-flash-lite, gemini-3.1-flash-lite-image, gemini-3.1-flash-lite-preview, gemini-3.1-flash-tts-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-3.8-flash-lite-tts, gemini-3.8-flash-tts, gemini-4-argon, gemini-4-carbon, gemini-4-helium, gemini-4-hydrogen, gemini-4-neon, gemini-flash-latest, gemini-flash-lite-latest, gemini-helium, gemini-nano-banana-2.1, gemini-nano-banana-3, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-pro-latest, gemini-robotics-er-2-preview, gemini-transcribe-1, gemma-4-26b-a4b-it, gemma-4-31b-it, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5, lyria-4, nano-banana-pro-preview
 Using Gemini model: gemini-3.8-flash
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-!! generation failed for 2026-12-29: The read operation timed out
-== Mittwoch, 30. Dezember 2026  special=None
-[gemini gemini-3.8-flash] in=4475 out=2755
-  drop weather: hitze Das Thermometer klettert munter in die Höhe! Such dir ein sc
-[gemini gemini-3.8-flash] in=1449 out=224
-  fix 13: Nimm dir selbst gegenüber die gleiche Nachsicht heraus, die du deinen liebsten Menschen schenkst. Du machst das wunderbar. 🌿  ->  Sei dir selbst gegenüber genauso nachsichtig, wie du es mit deinen liebsten Menschen bist. Du machst das wunderbar. 🌿
-  fix 18: Mittwoch teilt die Woche und schenkt uns schon einen Vorgeschmack auf ruhigere Tage. Lass dich von nichts aus der Fassung bringen! ☕  ->  Der Mittwoch teilt die Woche und schenkt uns schon einen Vorgeschmack auf ruhigere Tage. Lass dich von nichts aus der Fassung bringen! ☕
-  fix 21: Menschen wie du sind wie ein warmes Licht an trüben Tagen. Wie herrlich, dass es dich gibt! 🌸  ->  Menschen wie du sind ein warmes Licht an trüben Tagen. Wie herrlich, dass es dich gibt! 🌸
-  fix 27: Gegen grauen Regen hilft warme Laune von innen. Eingekuschelt auf dem Sofa ist solches Wetter doch am schönsten. ☕  ->  Gegen grauen Regen hilft wohlige Wärme von innen. Eingekuschelt auf dem Sofa ist solches Wetter doch am schönsten. ☕
-   saved 22 quotes, 15 weather
-photos: christmas candles
-photos: sunset lake
+[gemini gemini-3.8-flash] in=4516 out=3106
+!! generation failed for 2026-12-31: The read operation timed out
+photos: coffee cup morning
+photos: rain window drops
    skip download: HTTP Error 403: Forbidden
-   skip download: HTTP Error 403: Forbidden
-   skip download: HTTP Error 403: Forbidden
-   skip download: HTTP Error 403: Forbidden
-   skip download: HTTP Error 403: Forbidden
-[gemini gemini-3.8-flash] in=1413 out=62
+[gemini gemini-3.8-flash] in=3613 out=160
 landing: index.html
 legal: datenschutz.html + impressum.html
-feed: 18 days, 411 quotes, 240 weather, 37 photos
+feed: 17 days, 385 quotes, 240 weather, 37 photos
