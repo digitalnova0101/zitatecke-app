@@ -1,13 +1,30 @@
-skip (already have): 2026-12-30
 == Donnerstag, 31. Dezember 2026  special={'name': 'Silvester', 'heading': 'Guten Rutsch', 'mood': 'feier', 'tone': 'fröhlich, dankbar'}
 Gemini models: antigravity-preview-05-2026, antigravity-preview-09-2026, antigravity-preview-latest, deep-research-max-preview-04-2026, deep-research-preview-04-2026, gemini-2.5-computer-use-preview-10-2025, gemini-2.5-flash, gemini-2.5-flash-image, gemini-2.5-flash-lite, gemini-2.5-flash-preview-tts, gemini-2.5-pro, gemini-2.5-pro-preview-tts, gemini-3-flash-preview, gemini-3-pro-image, gemini-3-pro-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-image-preview, gemini-3.1-flash-lite, gemini-3.1-flash-lite-image, gemini-3.1-flash-lite-preview, gemini-3.1-flash-tts-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-3.8-flash-lite-tts, gemini-3.8-flash-tts, gemini-4-argon, gemini-4-carbon, gemini-4-helium, gemini-4-hydrogen, gemini-4-neon, gemini-flash-latest, gemini-flash-lite-latest, gemini-helium, gemini-nano-banana-2.1, gemini-nano-banana-3, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-pro-latest, gemini-robotics-er-2-preview, gemini-transcribe-1, gemma-4-26b-a4b-it, gemma-4-31b-it, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5, lyria-4, nano-banana-pro-preview
 Using Gemini model: gemini-3.8-flash
-[gemini gemini-3.8-flash] in=4516 out=3106
-!! generation failed for 2026-12-31: The read operation timed out
-photos: coffee cup morning
-photos: rain window drops
+[gemini gemini-3.8-flash] in=4516 out=3045
+[gemini gemini-3.8-flash] in=1602 out=168
+  fix 12: Jeder neue Schritt zählt, ganz egal wie klein er scheint. Vertraue deinem inneren Kompass und geh beharrlich weiter.  ->  Jeder neue Schritt zählt, ganz egal, wie klein er scheint. Vertraue deinem inneren Kompass und geh beharrlich weiter.
+  fix 22: Heute sagen wir Danke zu all den erlebten Momenten und heben das Glas auf das, was kommt. Hab einen heiteren Jahresausklang!  ->  Heute sagen wir Danke für all die erlebten Momente und heben das Glas auf das, was kommt. Hab einen heiteren Jahresausklang!
+  fix 31: Draußen tanzen die Tropfen auf den Gehwegen. Schnapp dir eine kuschelige Decke und lass die Welt draußen plätschern.  ->  Draußen tanzen die Tropfen auf den Gehwegen. Schnapp dir eine kuschelige Decke und lass die Welt einfach plätschern.
+  fix 39: Bei dieser Hitze hilft nur ein eiskaltes Getränk und die Füße hochlegen. Gönn dir viel Ruhe und trinke reichlich Wasser.  ->  Bei dieser Hitze hilft nur eins: ein eiskaltes Getränk und die Füße hochlegen. Gönn dir viel Ruhe und trinke reichlich Wasser.
+   saved 26 quotes, 16 weather
+== Freitag, 1. Januar 2027  special={'name': 'Neujahr', 'heading': 'Frohes neues Jahr', 'mood': 'feier', 'tone': 'fröhlich, hoffnungsvoll'}
+[gemini gemini-3.8-flash] in=4495 out=3100
+  drop weather: hitze Die Luft flimmert und das Thermometer klettert hoch. Such di
+[gemini gemini-3.8-flash] in=1624 out=277
+  reject: {'i': 35, 'reason': "Abwandlung des bekannten Zitats von Antoine de Saint-Exupéry ('Man sieht nur mit dem Herzen gut')."}
+  fix 9: Draußen schweigt die Winterkälte, drinnen wartet Geborgenheit. Atme tief durch und finde einen tiefen, heilsamen Schlummer.  ->  Draußen schweigt die Winterkälte, drinnen wartet Geborgenheit. Atme ruhig durch und finde einen tiefen, heilsamen Schlummer.
+  fix 15: Jeder Augenblick bietet die Einladung, freundlicher mit dir selbst umzugehen und das Leben mit weitem Herzen anzunehmen.  ->  Jeder Augenblick ist eine Einladung, freundlicher mit dir selbst umzugehen und das Leben mit weitem Herzen anzunehmen.
+  fix 21: Ganz gleich, was der Kalender anzeigt: An deiner Seite schmeckt das Leben einfach bunter. Schön, dass wir uns haben! 🌸  ->  Ganz gleich, was der Kalender anzeigt: An deiner Seite ist das Leben einfach bunter. Schön, dass wir uns haben! 🌸
+  fix 27: Blauer Himmel und purer Sonnenschein vertreiben jedes trübe Gemüt. Ein herrlicher Tag für einen ausgiebigen Spaziergang! ☀️  ->  Blauer Himmel und purer Sonnenschein vertreiben jede trübe Stimmung. Ein herrlicher Tag für einen ausgiebigen Spaziergang! ☀️
+   saved 26 quotes, 14 weather
+photos: umbrella rain street
    skip download: HTTP Error 403: Forbidden
-[gemini gemini-3.8-flash] in=3613 out=160
+   skip download: HTTP Error 403: Forbidden
+   skip download: HTTP Error 403: Forbidden
+   skip download: HTTP Error 403: Forbidden
+   skip download: HTTP Error 403: Forbidden
+photos: foggy forest morning
 landing: index.html
 legal: datenschutz.html + impressum.html
-feed: 17 days, 385 quotes, 240 weather, 37 photos
+feed: 19 days, 437 quotes, 240 weather, 37 photos
