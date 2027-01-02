@@ -1,32 +1,25 @@
-skip (already have): 2027-01-01
-== Samstag, 2. Januar 2027  special=None
+skip (already have): 2027-01-02
+== Sonntag, 3. Januar 2027  special=None
 Gemini models: antigravity-preview-05-2026, antigravity-preview-09-2026, antigravity-preview-latest, deep-research-max-preview-04-2026, deep-research-preview-04-2026, gemini-2.5-computer-use-preview-10-2025, gemini-2.5-flash, gemini-2.5-flash-image, gemini-2.5-flash-lite, gemini-2.5-flash-preview-tts, gemini-2.5-pro, gemini-2.5-pro-preview-tts, gemini-3-flash-preview, gemini-3-pro-image, gemini-3-pro-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-image-preview, gemini-3.1-flash-lite, gemini-3.1-flash-lite-image, gemini-3.1-flash-lite-preview, gemini-3.1-flash-tts-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-3.8-flash-lite-tts, gemini-3.8-flash-tts, gemini-4-argon, gemini-4-carbon, gemini-4-helium, gemini-4-hydrogen, gemini-4-neon, gemini-flash-latest, gemini-flash-lite-latest, gemini-helium, gemini-nano-banana-2.1, gemini-nano-banana-3, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-omni-flash-preview, gemini-pro-latest, gemini-robotics-er-2-preview, gemini-transcribe-1, gemma-4-26b-a4b-it, gemma-4-31b-it, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5, lyria-4, nano-banana-pro-preview
 Using Gemini model: gemini-3.8-flash
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[gemini gemini-3.8-flash] in=4508 out=2733
-[gemini gemini-3.8-flash] in=1440 out=169
-  fix 11: Dunkelheit legt sich schützend ums Haus. Lass los, was war, und schenke deinem Herzen die wohlverdiente Ruh.  ->  Dunkelheit legt sich schützend ums Haus. Lass los, was war, und schenke deinem Herzen die wohlverdiente Ruhe.
-  fix 24: Der Himmel zeigt sich heute im gemütlichen Grau. Perfektes Wetter, um drinnen bei einer heißen Tasse abzuschalten.  ->  Der Himmel zeigt sich heute im gemütlichen Grau. Perfektes Wetter, um drinnen bei einer heißen Tasse Tee abzuschalten.
-  fix 37: Eisblumen am Fenster und kalte Wangen: Kaltes Winterwetter hat doch was, besonders wenn die Stube schön warm ist.  ->  Eisblumen am Fenster und rote Wangen: Kaltes Winterwetter hat doch etwas, besonders wenn die Stube schön warm ist.
-   saved 22 quotes, 16 weather
-photos: autumn leaves
-photos: candles cozy
-[gemini gemini-3.8-flash] in=3615 out=154
+[gemini gemini-3.8-flash] in=4533 out=2736
+  drop weather: hitze Die Luft flimmert und das Thermometer klettert hoch. Such di
+[gemini gemini-3.8-flash] in=1410 out=487
+  reject: {'i': 34, 'reason': "Widersprüchlicher Einstieg ('Herrlich warm, aber ganz schön heiß!') und unnatürliche Formulierung ('Schattengarten')."}
+  fix 14: Manchmal ist das Wertvollste, was du heute tun kannst, dir selbst mit Geduld und Nachsicht zu begegnen. 🌿  ->  Manchmal ist das Wertvollste, was du tun kannst, dir selbst mit Geduld und Nachsicht zu begegnen. 🌿
+  fix 16: Ruhige Wellen formen mit der Zeit die festesten Steine. Beständigkeit und ein gelassenes Gemüt bringen dich ans Ziel.  ->  Ruhige Wellen schleifen mit der Zeit selbst die härtesten Steine. Beständigkeit und ein gelassenes Gemüt bringen dich ans Ziel.
+  fix 20: Freundschaft wie unsere ist ein kostbares Geschenk. Danke, dass du mein Leben immer wieder mit Fröhlichkeit bereicherst.  ->  Eine Freundschaft wie unsere ist ein kostbares Geschenk. Danke, dass du mein Leben immer wieder mit Fröhlichkeit bereicherst.
+  fix 24: Dicke Wolken am Himmel laden zum Einigeln ein. Perfektes Wetter für eine dicke Decke und ein gutes Gespräch.  ->  Dicke Wolken am Himmel laden zum Einigeln ein. Perfektes Wetter für eine warme Decke und ein gutes Gespräch.
+  fix 26: Das leise Trommeln der Tropfen am Fenster hat etwas Wundervolles. Mach es dir drinnen richtig behaglich und trocken.  ->  Das leise Trommeln der Tropfen am Fenster hat etwas Wundervolles. Bleib im Trockenen und mach es dir richtig behaglich.
+  fix 32: Lass dir den Kopf vom Wind frei pusten! Es tut so gut, die frische Energie zu spüren und alte Sorgen ziehen zu lassen.  ->  Lass dir den Kopf vom Wind freipusten! Es tut so gut, die frische Energie zu spüren und alte Sorgen ziehen zu lassen.
+  fix 33: Draußen rauscht der Wind durch die Zweige. Umso schöner ist es, nach einem kräftigen Spaziergang ins Warme zu kommen. 🍃  ->  Draußen rauscht der Wind durch die Zweige. Umso schöner ist es, nach einem ausgiebigen Spaziergang ins Warme zu kommen. 🍃
+  fix 35: Väterchen Frost hat die Welt fest im Griff. Kuschel dich fest ein und wärme dich an einem duftenden Becher Tee.  ->  Väterchen Frost hat die Welt fest im Griff. Kuschel dich warm ein und wärme dich an einem duftenden Becher Tee.
+   saved 22 quotes, 14 weather
+photos: snow landscape
+   skip download: HTTP Error 403: Forbidden
+   skip download: HTTP Error 403: Forbidden
+photos: sunrise landscape
+[gemini gemini-3.8-flash] in=8037 out=373
 landing: index.html
 legal: datenschutz.html + impressum.html
 feed: 20 days, 459 quotes, 240 weather, 37 photos
